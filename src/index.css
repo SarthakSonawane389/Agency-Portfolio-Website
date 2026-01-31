@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #111;
+  line-height: 0.7;
+ 
+}
+i{
+  color:blue ;
+}
+.hidden-scrollbar::-webkit-scrollbar{
+ display:none;
+}
